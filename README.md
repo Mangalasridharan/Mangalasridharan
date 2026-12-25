@@ -48,11 +48,11 @@ availability: Open from September 2025
 
 <!-- LANG_BARS_START -->
 ```text
-TypeScript      4 repos █████░░░░░░░░░░░░░░░░░░░░  21.05 %
-Jupyter Notebook   4 repos █████░░░░░░░░░░░░░░░░░░░░  21.05 %
-C++             3 repos ████░░░░░░░░░░░░░░░░░░░░░  15.79 %
-Python          2 repos ███░░░░░░░░░░░░░░░░░░░░░░  10.53 %
-Java            2 repos ███░░░░░░░░░░░░░░░░░░░░░░  10.53 %
+TypeScript      5 repos ██████░░░░░░░░░░░░░░░░░░░  25.00 %
+Jupyter Notebook   4 repos █████░░░░░░░░░░░░░░░░░░░░  20.00 %
+C++             3 repos ████░░░░░░░░░░░░░░░░░░░░░  15.00 %
+Python          2 repos ██░░░░░░░░░░░░░░░░░░░░░░░  10.00 %
+Java            2 repos ██░░░░░░░░░░░░░░░░░░░░░░░  10.00 %
 ```
 <!-- LANG_BARS_END -->
 
